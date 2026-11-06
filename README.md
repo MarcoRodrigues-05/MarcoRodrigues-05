@@ -7,6 +7,8 @@
 Atuo no desenvolvimento de soluções envolvendo software, dados e automação, 
 transformando problemas reais em aplicações utilizadas no dia a dia.
 
+🌐 **[Conheça meu portfólio](https://marcorodrigues-portfolio-dev.vercel.app/)** — minha trajetória, competências e projetos profissionais e acadêmicos.
+
 ## 🚀 Projetos em destaque
 
 ### 🐊 Jacaré Utilidades — E-commerce Full Stack
