@@ -35,13 +35,17 @@ https://github.com/Caiman-Dev-Studio/E-commerce_JacareUtilidade
 
 ---
 
-### 🚌 UTrip
+### 🚗 Gestão de Estacionamento
 
-Projeto acadêmico de uma aplicação mobile voltada para linhas de transporte universitário.
+Aplicação web e API em Java e Spring Boot para controlar vagas, entrada e saída de veículos. O projeto documenta as escolhas de estruturas de dados, os testes automatizados e as medições de desempenho. [Ver projeto](https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico)
 
 ### 🍎 NutriLife
 
-Projeto acadêmico desenvolvido em parceria com alunos de Nutrição.
+Aplicativo desenvolvido em parceria com estudantes de Nutrição para organizar pacientes, calcular indicadores nutricionais e criar dietas compartilháveis em PDF. [Ver projeto](https://github.com/MarcoRodrigues-05/NutriLife-ProjetoUna)
+
+### 🚌 UTrip
+
+Protótipo de aplicativo para transporte universitário com mapa e seleção de rotas, desenvolvido em React Native e Spring Boot. [Ver projeto](https://github.com/MarcoRodrigues-05/UTrip-App)
 
 ## 🛠️ Tecnologias
 
