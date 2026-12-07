@@ -35,13 +35,13 @@ https://github.com/Caiman-Dev-Studio/E-commerce_JacareUtilidade
 
 ---
 
-### 🚗 Gestão de Estacionamento
-
-Aplicação web e API em Java e Spring Boot para controlar vagas, entrada e saída de veículos. O projeto documenta as escolhas de estruturas de dados, os testes automatizados e as medições de desempenho. [Ver projeto](https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico)
-
 ### 🍎 NutriLife
 
 Aplicativo desenvolvido em parceria com estudantes de Nutrição para organizar pacientes, calcular indicadores nutricionais e criar dietas compartilháveis em PDF. [Ver projeto](https://github.com/MarcoRodrigues-05/NutriLife-ProjetoUna)
+
+### 🚗 Gestão de Estacionamento
+
+Aplicação web e API em Java e Spring Boot para controlar vagas, entrada e saída de veículos. O projeto documenta as escolhas de estruturas de dados, os testes automatizados e as medições de desempenho. [Ver projeto](https://github.com/MarcoRodrigues-05/Gestao-Estacionamento-ProjetoAcademico)
 
 ### 🚌 UTrip
 
